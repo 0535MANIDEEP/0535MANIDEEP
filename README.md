@@ -1,14 +1,15 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/0535MANIDEEP/0535MANIDEEP/main/github-banner.png" alt="Manideep Daram — Full Stack Developer" width="100%" />
+**Manideep Daram**
 
-**Full Stack Developer | React · Vue · TypeScript · Node.js · PostgreSQL**
+**B.Tech CSE 2024, Hyderabad | Entry-level Data Analyst**
 
-B.Tech CSE May 2024 · 8.53 / 10.0 · Interned on a production risk-management app · Two shipped public projects · Role-based access control enforced at the API, not hidden in the UI
+8.53 / 10.0 · SQL and Python (pandas) · One public sales analysis project · Seven-month frontend internship
 
-<a href="https://0535manideep.github.io/manideepdaram/">🌐 Portfolio</a> ·
-<a href="https://linkedin.com/in/manideep-daram">in LinkedIn</a> ·
-<a href="mailto:manideepdaram@gmail.com">✉ Email</a>
+<a href="https://github.com/0535MANIDEEP/data-analyst-fresher-project">Data project</a> ·
+<a href="https://0535manideep.github.io/manideepdaram/">Portfolio</a> ·
+<a href="https://linkedin.com/in/manideep-daram">LinkedIn</a> ·
+<a href="mailto:manideepdaram@gmail.com">Email</a>
 
 </div>
 
@@ -16,58 +17,69 @@ B.Tech CSE May 2024 · 8.53 / 10.0 · Interned on a production risk-management a
 
 ## About me
 
-I build **end-to-end web applications** in TypeScript — React 19 and Next.js on the front end, Node.js and Express on the back, PostgreSQL underneath. B.Tech in Computer Science, 8.53 CGPA from Vidya Jyothi Institute of Technology, Hyderabad (Aug 2020 – Apr 2024).
+I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology, Hyderabad, with 8.53 CGPA. I am looking for entry-level data analyst and technical roles.
 
-Interned for **7 months at Crystalline Software Technologies** — shipped Vue.js screens for a production risk-management SPA, alongside the backend team. I enforce access control at the service layer — the rule comes from the database, not the token. I believe in tests you can open and read. I believe in free-tier deploys, no fantasy pricing.
+My data work is a public project on the Sample Superstore dataset. I cleaned 9,994 order lines with pandas, loaded them into SQLite, wrote 14 SQL queries using CTEs and window functions, and documented the findings. The repository contains the raw data, the cleaning notebook, the queries and the saved query output, so the numbers can be checked.
 
-> I write code you can read to understand. Fewer comments than you expect. More tests than you do.
+Before that I spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, not a data role, and I describe it as an internship.
 
----
-
-## 📁 Currently working on
-
-> **Open to fresher Full Stack roles** — Hyderabad, remote or hybrid. Bring me a real problem and I'll ship it.
-
-- ✅ **Live** on every host: **TaskFlow** · **DocVault** · **Portfolio**
-- 📝 **Coming soon** — browser extension (page-to-Markdown, one click, INR 299 one-time, coming soon to the Chrome Web Store)
-- ✍️ **Writing** — two technical posts are shipping for `/writing` (*How I keep two apps green* / *The RBAC pattern: one matrix, two places*)
+> I would rather show the queries and the output than list a tool I have not used.
 
 ---
 
-## 🔥 Featured projects
+## Currently looking for
 
-| Project | What it is | Status |
-| --- | --- | --- |
-| **TaskFlow** — [repo](https://github.com/0535MANIDEEP/taskflow) · [live](https://taskflow-web-rosy.vercel.app) | Full stack task manager — layered services, JWT auth, RBAC at the API, **44 tests** on every push | ✅ Live |
-| **DocVault** — [repo](https://github.com/0535MANIDEEP/docvault) · [live](https://docvault-blond-rho.vercel.app) | Document manager with enforced UI+API permissions matrix; **15 tests** on every push | ✅ Live |
-| **Portfolio** — [repo](https://github.com/0535MANIDEEP/manideepdaram) · [live](https://0535manideep.github.io/manideepdaram/) | This site, this README — tested, deployed, verified before every push | ✅ Live |
+Entry-level Data Analyst, Data Analyst Associate or Business Analyst roles. Hyderabad, Pune, Chennai, Bengaluru or remote. Available to join within 15 days.
 
 ---
 
-## 🛠️ Stack
+## Data analysis project
 
-| Layer | I use |
+**[Sales Analysis using SQL and Python](https://github.com/0535MANIDEEP/data-analyst-fresher-project)**
+
+Public Sample Superstore data, 9,994 order lines dated 2015 to 2018.
+
+- Cleaned in pandas: parsed dates, trimmed text, left blank postal codes blank, kept real negative profits
+- Loaded into SQLite and queried with 14 numbered SQL statements using CTEs and window functions
+- Findings come from the saved query output: $2,297,200.86 sales, 12.47% margin, -48.16% margin at discounts of 31% and above, Tables losing $17,725.48
+- Charts exported with matplotlib
+
+TaskFlow and DocVault are separate full-stack practice projects listed below. They are not employment and not data analysis work.
+
+---
+
+## Practice projects
+
+| Project | What it is |
 | --- | --- |
-| Language | TypeScript · JavaScript (ES6+) · SQL |
-| Frontend | React 19 · Next.js · Vue.js · Tailwind CSS |
-| Backend | Node.js · Express · REST APIs · Service layer · Postgres |
-| Auth | JWT · bcrypt — rules at the service layer, never buried in the UI |
-| Testing | Vitest · Postman · GitHub Actions CI on every push |
-| Tooling | Git · Vite · Vercel · GitHub Pages · Neon (free) |
+| **TaskFlow** ([repo](https://github.com/0535MANIDEEP/taskflow), [live](https://taskflow-web-rosy.vercel.app)) | Task manager with JWT auth and role checks enforced in the service layer, 44 tests on every push |
+| **DocVault** ([repo](https://github.com/0535MANIDEEP/docvault), [live](https://docvault-blond-rho.vercel.app)) | Document manager with one permission matrix checked in the UI and the API, 15 tests on every push |
+| **Portfolio** ([repo](https://github.com/0535MANIDEEP/manideepdaram), [live](https://0535manideep.github.io/manideepdaram/)) | The site that describes this work |
 
 ---
 
-## ✍️ Writing & Publication
+## Tools I have used
 
-- [FoodForward: An Initiative to Reduce Food Wastage](https://www.jetir.org/papers/JETIR2404570.pdf) — JETIR, April 2024 (UGC-approved journal)
-- Coming soon: *How I keep two apps green on every push* · *The RBAC pattern: one matrix, two places*
+| Area | Tools |
+| --- | --- |
+| Data | SQL, SQLite, Python, pandas, matplotlib |
+| Core | DBMS, Data Structures, Git, HTML, CSS, JavaScript |
+| Practice projects | React, TypeScript, Node.js, PostgreSQL |
+
+I do not have Power BI, Tableau or production dashboard experience yet, so I am not listing them.
 
 ---
 
-## 📫 Reach me
+## Publication
 
-<a href="https://linkedin.com/in/manideep-daram">in /manideep-daram</a> ·
-<a href="https://0535manideep.github.io/manideepdaram/">manideepdaram</a> ·
+- [FoodForward: An Initiative to Reduce Food Wastage](https://www.jetir.org/papers/JETIR2404570.pdf), JETIR, April 2024. Co-author.
+
+---
+
+## Reach me
+
+<a href="https://linkedin.com/in/manideep-daram">LinkedIn</a> ·
+<a href="https://0535manideep.github.io/manideepdaram/">Portfolio</a> ·
 <a href="mailto:manideepdaram@gmail.com">manideepdaram@gmail.com</a>
 
-<sub>Built on free tiers, pushed to main, tested before deploy.</sub>
+<sub>Everything linked here is public and verifiable.</sub>
