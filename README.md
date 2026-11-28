@@ -48,6 +48,24 @@ TaskFlow and DocVault are separate full-stack practice projects listed below. Th
 
 ---
 
+## Learning path
+
+Seven days of free material mapped to the exact files in the public project. The order is the order I would use again. All five sources are free to open.
+
+| Day | Focus | Free source | File |
+| --- | --- | --- | --- |
+| 1 | SQL foundations | [freeCodeCamp SQL tutorial](https://www.youtube.com/watch?v=HXV3zeQKqGY) | `sql/analysis.sql` |
+| 2 | Joins and aggregation | [SQLZoo](https://sqlzoo.net/wiki/SQL_Tutorial) | `sql/analysis.sql` |
+| 3 | CTEs and window functions | [Kaggle Advanced SQL](https://www.kaggle.com/learn/advanced-sql) | `outputs/query_results.txt` |
+| 4 | Cleaning with pandas | [prepare.py](https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/python/prepare.py) | `python/prepare.py` |
+| 5 | Querying SQLite | [SQLite docs](https://sqlite.org/lang.html) | `sql/analysis.sql` |
+| 6 | Building the dashboard | [docs/app.js](https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/docs/app.js) | `docs/app.js` |
+| 7 | Reproduce and explain | [Saved output](https://github.com/0535MANIDEEP/data-analyst-fresher-project/blob/main/outputs/query_results.txt) | `outputs/query_results.txt` |
+
+[Intro to SQL on Kaggle](https://www.kaggle.com/learn/intro-to-sql) is the free course used alongside days 1 and 2. The pipeline is `superstore.csv` to pandas to SQLite to 14 SQL queries to `query_results.txt` to the HTML/JavaScript dashboard.
+
+---
+
 ## Practice projects
 
 | Project | What it is |
