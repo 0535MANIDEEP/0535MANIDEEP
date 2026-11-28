@@ -66,6 +66,18 @@ Seven days of free material mapped to the exact files in the public project. The
 
 ---
 
+## Free course credentials
+
+Three free course completions with issuer verification pages. None is a proctored exam, none required payment, and none carries a no-assistance pledge.
+
+| Issuer | Course | Completion | Verify |
+| --- | --- | --- | --- |
+| Kaggle Learn | Intro to SQL | 100% | [Certificate](https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql) |
+| Kaggle Learn | Advanced SQL | 100% | [Certificate](https://www.kaggle.com/learn/certification/manideepdaram/advanced-sql) |
+| IBM SkillsBuild | Data Fundamentals | 100%, 7 of 7 modules | [Credly badge](https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18) |
+
+---
+
 ## Practice projects
 
 | Project | What it is |
