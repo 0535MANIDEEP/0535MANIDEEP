@@ -23,7 +23,17 @@ My data work is a public project on the Sample Superstore dataset. I cleaned 9,9
 
 Before that I spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, not a data role, and I describe it as an internship.
 
+After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two full-stack hobby projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level data roles.
+
+TaskFlow and DocVault are hobby projects I explored with AI help. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment, not data analysis work, and not evidence for a Data Analyst role. The repos and demos stay public so visitors can check them.
+
 > I would rather show the queries and the output than list a tool I have not used.
+
+---
+
+## Hackathon participation
+
+In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bharat Hackathon idea submissions: Multilingual Mandi and SutraCode. Both documents are published in [ai-for-bharat-hackathon](https://github.com/0535MANIDEEP/ai-for-bharat-hackathon). They are ideas, not a win, not a prototype, and not employment. The figures inside them are proposal targets, not measured results.
 
 ---
 
@@ -44,7 +54,7 @@ Public Sample Superstore data, 9,994 order lines dated 2015 to 2018.
 - Findings come from the saved query output: $2,297,200.86 sales, 12.47% margin, -48.16% margin at discounts of 31% and above, Tables losing $17,725.48
 - Charts exported with matplotlib
 
-TaskFlow and DocVault are separate full-stack practice projects listed below. They are not employment and not data analysis work.
+TaskFlow and DocVault are separate AI-assisted hobby projects listed below. They are not employment and not data analysis work.
 
 ---
 
@@ -68,13 +78,18 @@ Seven days of free material mapped to the exact files in the public project. The
 
 ## Free course credentials
 
-Three free course completions with issuer verification pages. None is a proctored exam, none required payment, and none carries a no-assistance pledge.
+Six free course completions. Three have issuer verification pages and three have certificate PDFs with a Cert ID. None is a proctored exam, none required payment, and none carries a no-assistance pledge.
 
 | Issuer | Course | Completion | Verify |
 | --- | --- | --- | --- |
 | Kaggle Learn | Intro to SQL | 100% | [Certificate](https://www.kaggle.com/learn/certification/manideepdaram/intro-to-sql) |
 | Kaggle Learn | Advanced SQL | 100% | [Certificate](https://www.kaggle.com/learn/certification/manideepdaram/advanced-sql) |
 | IBM SkillsBuild | Data Fundamentals | 100%, 7 of 7 modules | [Credly badge](https://www.credly.com/earner/earned/badge/c6b06d3a-4a57-4044-bf8e-2f3ecf5e3a18) |
+| Cisco Networking Academy | Programming Essentials in C | 26 Jul 2021 | [Certificate PDF](https://github.com/0535MANIDEEP/free-course-certificates/blob/main/cisco-c-programming-2021.pdf) |
+| Cisco Networking Academy | Programming Essentials in Python | 26 May 2022 | [Certificate PDF](https://github.com/0535MANIDEEP/free-course-certificates/blob/main/cisco-python-essentials-2022.pdf) |
+| Cisco Networking Academy | Networking Essentials | 07 Jul 2023 | [Certificate PDF](https://github.com/0535MANIDEEP/free-course-certificates/blob/main/cisco-networking-essentials-2023.pdf) |
+
+The Cisco PDFs and their Cert IDs are collected in [free-course-certificates](https://github.com/0535MANIDEEP/free-course-certificates). No public issuer verification page is claimed for them.
 
 ---
 
@@ -82,8 +97,8 @@ Three free course completions with issuer verification pages. None is a proctore
 
 | Project | What it is |
 | --- | --- |
-| **TaskFlow** ([repo](https://github.com/0535MANIDEEP/taskflow), [live](https://taskflow-web-rosy.vercel.app)) | Task manager with JWT auth and role checks enforced in the service layer, 44 tests on every push |
-| **DocVault** ([repo](https://github.com/0535MANIDEEP/docvault), [live](https://docvault-blond-rho.vercel.app)) | Document manager with one permission matrix checked in the UI and the API, 15 tests on every push |
+| **TaskFlow** ([repo](https://github.com/0535MANIDEEP/taskflow), [live](https://taskflow-web-rosy.vercel.app)) | AI-assisted hobby project. Task manager with JWT auth and role checks enforced in the service layer, 44 tests on every push |
+| **DocVault** ([repo](https://github.com/0535MANIDEEP/docvault), [live](https://docvault-blond-rho.vercel.app)) | AI-assisted hobby project. Document manager with one permission matrix checked in the UI and the API, 15 tests on every push |
 | **Portfolio** ([repo](https://github.com/0535MANIDEEP/manideepdaram), [live](https://0535manideep.github.io/manideepdaram/)) | The site that describes this work |
 
 ---
@@ -94,7 +109,8 @@ Three free course completions with issuer verification pages. None is a proctore
 | --- | --- |
 | Data | SQL, SQLite, Python, pandas, matplotlib |
 | Core | DBMS, Data Structures, Git, HTML, CSS, JavaScript |
-| Practice projects | React, TypeScript, Node.js, PostgreSQL |
+
+React, TypeScript, Node.js and PostgreSQL appear only inside the AI-assisted hobby projects above. They are not job-facing skills for a Data Analyst role.
 
 I do not have Power BI, Tableau or production dashboard experience yet, so I am not listing them.
 
