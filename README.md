@@ -4,7 +4,7 @@
 
 **B.Tech CSE Fresher (2024) | SQL, Python, Web**
 
-8.53 / 10.0 · SQL, Python (pandas), Git, HTML and CSS · One public SQL and Python project · Seven-month frontend internship
+8.53 / 10.0 · SQL, Python (pandas), Git, HTML and CSS · One public SQL and Python project · Six-month frontend internship
 
 <a href="https://github.com/0535MANIDEEP/data-analyst-fresher-project">Data project</a> ·
 <a href="https://0535manideep.github.io/manideepdaram/">Portfolio</a> ·
@@ -21,7 +21,7 @@ I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology,
 
 My data work is a public project on the Sample Superstore dataset. I cleaned 9,994 order lines with pandas, loaded them into SQLite, wrote 14 SQL queries using CTEs and window functions, and documented the findings. The repository contains the raw data, the cleaning notebook, the queries and the saved query output, so the numbers can be checked.
 
-Before that I spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, not a data role, and I describe it as an internship.
+Before that I spent six months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, not a data role, and I describe it as an internship.
 
 After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two hobby web projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level roles.
 
