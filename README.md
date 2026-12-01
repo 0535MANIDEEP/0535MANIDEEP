@@ -2,9 +2,9 @@
 
 **Manideep Daram**
 
-**B.Tech CSE 2024, Hyderabad | Entry-level Data Analyst**
+**B.Tech CSE Fresher (2024) | SQL, Python, Web**
 
-8.53 / 10.0 · SQL and Python (pandas) · One public sales analysis project · Seven-month frontend internship
+8.53 / 10.0 · SQL, Python (pandas), Git, HTML and CSS · One public SQL and Python project · Seven-month frontend internship
 
 <a href="https://github.com/0535MANIDEEP/data-analyst-fresher-project">Data project</a> ·
 <a href="https://0535manideep.github.io/manideepdaram/">Portfolio</a> ·
@@ -17,15 +17,15 @@
 
 ## About me
 
-I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology, Hyderabad, with 8.53 CGPA. I am looking for entry-level data analyst and technical roles.
+I am a 2024 Computer Science graduate from Vidya Jyothi Institute of Technology, Hyderabad, with 8.53 CGPA. I am open to entry-level roles. My skills are SQL, Python (pandas), SQLite, Git, HTML and CSS.
 
 My data work is a public project on the Sample Superstore dataset. I cleaned 9,994 order lines with pandas, loaded them into SQLite, wrote 14 SQL queries using CTEs and window functions, and documented the findings. The repository contains the raw data, the cleaning notebook, the queries and the saved query output, so the numbers can be checked.
 
 Before that I spent seven months as a Frontend Developer Intern at Crystalline Software Technologies, working on screens for a production risk-management application. That was frontend work, not a data role, and I describe it as an internship.
 
-After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two full-stack hobby projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level data roles.
+After graduating in 2024 I had no full-time job. I kept working with tech. I completed free SQL and IBM courses, built and published a 14-query Superstore analysis with a plain HTML/JavaScript dashboard, and used AI help to explore two hobby web projects. In January 2026 I led a team for two AWS AI for Bharat Hackathon idea submissions. Public GitHub commits in November 2026 show the work. I am now applying for entry-level roles.
 
-TaskFlow and DocVault are hobby projects I explored with AI help. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment, not data analysis work, and not evidence for a Data Analyst role. The repos and demos stay public so visitors can check them.
+TaskFlow and DocVault are AI-assisted hobby projects. I wrote the code and used AI to understand errors, explain patterns and try ideas. They are not employment and not job-facing skills. The repos and demos stay public so visitors can check them.
 
 > I would rather show the queries and the output than list a tool I have not used.
 
@@ -39,7 +39,7 @@ In January 2026 I was team leader of Hyderabad Hustlers for two AWS AI for Bhara
 
 ## Currently looking for
 
-Entry-level Data Analyst, Data Analyst Associate or Business Analyst roles. Hyderabad, Pune, Chennai, Bengaluru or remote. Available to join within 15 days.
+Entry-level roles. Hyderabad, Pune, Chennai, Bengaluru or remote. Available to join within 15 days.
 
 ---
 
@@ -110,7 +110,7 @@ The Cisco PDFs and their Cert IDs are collected in [free-course-certificates](ht
 | Data | SQL, SQLite, Python, pandas, matplotlib |
 | Core | DBMS, Data Structures, Git, HTML, CSS, JavaScript |
 
-React, TypeScript, Node.js and PostgreSQL appear only inside the AI-assisted hobby projects above. They are not job-facing skills for a Data Analyst role.
+React, TypeScript, Node.js and PostgreSQL appear only inside the AI-assisted hobby projects above. They are not job-facing skills for an entry-level fresher role.
 
 I do not have Power BI, Tableau or production dashboard experience yet, so I am not listing them.
 
