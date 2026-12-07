@@ -2,7 +2,7 @@
 
 **Manideep Daram**
 
-**B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS | Open to Entry-Level Roles**
+**B.Tech CSE Graduate (2024) | Fresher | Python, SQL, HTML, CSS, JavaScript | Open to Entry-Level Roles**
 
 8.53 / 10.0 · Vidya Jyothi Institute of Technology, Hyderabad
 
