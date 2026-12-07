@@ -34,7 +34,7 @@ B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, H
 
 ## Experience
 
-Frontend Developer Intern, Crystalline Software Technologies (Dec 2023-May 2024). Internship listed as past experience only.
+Frontend Developer Intern, Crystalline Software Technologies (Dec 2023-May 2024).
 
 ## Free course completions
 
