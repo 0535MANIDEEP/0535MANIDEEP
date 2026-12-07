@@ -30,7 +30,7 @@ B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, H
 
 **Student Result Calculator** — a simple command-line practice project in Python and SQLite: enter a student name and marks for 5 subjects, and it calculates the total, percentage and grade (A/B/C/D/F), then saves the result with basic SQL. Built to practice Python functions, loops and if-elif conditions, and SQL CREATE TABLE / INSERT / SELECT.
 
-**Weather App** — search a city: a GET request to the geocoding API returns latitude/longitude, then a GET request to the forecast API returns temperature, weather code and wind speed. The last result is saved in localStorage and shown again on reload without a new API call. Built to practice JavaScript fetch/await and basic DOM.
+**Weather App** — React practice project: search a city, fetch current weather from two GET APIs (geocoding, then forecast), and save the last result in localStorage. Components: App, SearchForm, WeatherCard; state with useState/useEffect.
 
 ## Experience
 
