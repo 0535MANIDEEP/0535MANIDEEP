@@ -12,7 +12,7 @@ Fundamentals from B.Tech coursework, free courses, and practice projects: C prog
 
 ## Featured Projects
 - **Weather App** - React city-search weather app using two Open-Meteo GET API calls (geocoding, then forecast). Saves the last result in localStorage. Live: https://0535manideep.github.io/weather-app-react/ | Repo: https://github.com/0535MANIDEEP/weather-app-react
-- **Student Result Calculator** - Python and SQLite command-line project. Takes a student name and marks for 5 subjects, calculates total, percentage, and grade (A/B/C/D/F), and saves the result with basic SQL (CREATE TABLE, INSERT, SELECT). Repo: https://github.com/0535MANIDEEP/student-result-calculator
+- **Student Result Calculator** - Python and SQLite project, CLI plus a small REST API (http.server, GET/POST/DELETE, validation, unit tests). Takes a student name and marks for 5 subjects, calculates total, percentage, and grade (A/B/C/D/F), and saves the result with basic SQL (CREATE TABLE, INSERT, SELECT). Repo: https://github.com/0535MANIDEEP/student-result-calculator
 
 ## Practice
 
