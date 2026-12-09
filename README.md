@@ -14,6 +14,13 @@ Fundamentals from B.Tech coursework, free courses, and practice projects: C prog
 - **Weather App** - React city-search weather app using two Open-Meteo GET API calls (geocoding, then forecast). Saves the last result in localStorage. Live: https://0535manideep.github.io/weather-app-react/ | Repo: https://github.com/0535MANIDEEP/weather-app-react
 - **Student Result Calculator** - Python and SQLite command-line project. Takes a student name and marks for 5 subjects, calculates total, percentage, and grade (A/B/C/D/F), and saves the result with basic SQL (CREATE TABLE, INSERT, SELECT). Repo: https://github.com/0535MANIDEEP/student-result-calculator
 
+## Practice
+
+[LeetCode](https://leetcode.com/u/manideep_daram/): 90 problems solved (53 Easy, 34 Medium, 3 Hard). Both cards below update live from the account.
+
+<img src="https://leetcard.jacoblin.cool/manideep_daram?theme=light&font=Jost" alt="LeetCode problems solved by difficulty" height="200" />
+<img src="https://leetcard.jacoblin.cool/manideep_daram?ext=activity&theme=light&font=Jost" alt="LeetCode submission activity heatmap" height="200" />
+
 ## Experience
 **Frontend Developer Intern** - Crystalline Software Technologies, Hyderabad (Dec 2023 to May 2024)
 - Built UI components using Vue.js during the internship term.
