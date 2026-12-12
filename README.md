@@ -16,7 +16,7 @@ Fundamentals from B.Tech coursework, free courses, and practice projects: C prog
 
 ## Practice
 
-[LeetCode](https://leetcode.com/u/manideep_daram/): 90 problems solved (53 Easy, 34 Medium, 3 Hard). [HackerRank](https://www.hackerrank.com/profile/manideepdaram): SQL and C language skill badges. The cards below update live from the accounts.
+[LeetCode](https://leetcode.com/u/manideep_daram/): 90 problems solved (53 Easy, 34 Medium, 3 Hard). HackerRank: SQL and C language skill badges. The cards below update live from the accounts.
 
 <img src="https://leetcard.jacoblin.cool/manideep_daram?theme=light&font=Jost" alt="LeetCode problems solved by difficulty" height="200" />
 <img src="https://leetcard.jacoblin.cool/manideep_daram?ext=activity&theme=light&font=Jost" alt="LeetCode submission activity heatmap" height="200" />
