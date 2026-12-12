@@ -7,11 +7,12 @@ Python | SQL | HTML | CSS | JavaScript | React
 [Portfolio](https://0535manideep.github.io/manideepdaram/) | [LinkedIn](https://linkedin.com/in/manideep-daram) | [Email](mailto:manideepdaram@gmail.com)
 
 ## About
-B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level roles in frontend and full-stack development.
-Fundamentals from B.Tech coursework, free courses, and practice projects: C programming, Python basics, DBMS and SQL basics, HTML, CSS, JavaScript basics, REST APIs (basic GET/fetch), localStorage, Git basics, and React basics (components, props, useState, useEffect).
+B.Tech Computer Science graduate (2024), Vidya Jyothi Institute of Technology, Hyderabad (CGPA 8.53/10). Fresher open to entry-level software, frontend and Java trainee roles.
+Fundamentals from B.Tech coursework, courses, and projects: C programming, Python basics, DBMS and SQL basics, HTML, CSS, JavaScript basics, REST APIs (basic GET/fetch), localStorage, Git basics, and React basics (components, props, useState, useEffect).
 
 ## Featured Projects
-- **Weather App** - React city-search weather app using two Open-Meteo GET API calls (geocoding, then forecast). Saves the last result in localStorage. Live: https://0535manideep.github.io/weather-app-react/ | Repo: https://github.com/0535MANIDEEP/weather-app-react
+- **Mini Store** - E-commerce demo: Python REST API (http.server + SQLite) with a vanilla JavaScript storefront. The server validates the cart, recomputes totals from database prices and decrements stock in one transaction; 7 unittest cases against a real HTTP server. Repo: https://github.com/0535MANIDEEP/mini-store
+- **LinkedIn Badge Generator** - SVG badge builder (nameplate, open-to-work, certificate) with photo upload and PNG/SVG/PDF export, no dependencies. Live: https://0535manideep.github.io/linkedin-badge-generator/ | Repo: https://github.com/0535MANIDEEP/linkedin-badge-generator
 - **Student Result Calculator** - Python and SQLite project, CLI plus a small REST API (http.server, GET/POST/DELETE, validation, unit tests). Takes a student name and marks for 5 subjects, calculates total, percentage, and grade (A/B/C/D/F), and saves the result with basic SQL (CREATE TABLE, INSERT, SELECT). Repo: https://github.com/0535MANIDEEP/student-result-calculator
 
 ## Practice
@@ -33,7 +34,7 @@ Fundamentals from B.Tech coursework, free courses, and practice projects: C prog
 - **Database:** DBMS, SQL basics, SQLite
 - **Tools:** Git, GitHub, VS Code
 
-## Free Course Completions
+## Certifications
 - Kaggle Learn - Intro to SQL
 - IBM SkillsBuild - Data Fundamentals
 - Cisco Networking Academy - Programming Essentials in C, Programming Essentials in Python, Networking Essentials
